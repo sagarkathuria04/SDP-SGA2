@@ -1,0 +1,10 @@
+git init		Initializes a directory as a git repository
+git add .		Stages files for the next commit
+git commit		Commits files to the git repository
+git status		Returns the status of the repository
+git checkout		Switches branches
+git merge		Merges branches to the currently active branch
+git log			Displays commit history
+git revert		Creates a commit that reverses the changes from previous ones
+git remote add origin	Adds a remote server for git
+git push		Pushes commits from a local repository to the online repository
